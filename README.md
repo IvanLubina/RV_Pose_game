@@ -7,7 +7,7 @@ An interactive computer vision project built with **OpenCV** and **Google MediaP
 ## 🚀 Quick start
 
 ```bash
-pip install opencv-python mediapipe numpy
+pip install -r requirements.txt
 python test.py        # first run only: downloads the pose model and checks the camera (Q to exit)
 python pose_game.py   # starts the demo; type your name and press ENTER to play
 ```
@@ -139,6 +139,7 @@ Level files are looked up in `annotations/` and `annotations_animals/`, and imag
 ├── playlist_1.json           # All 16 animal levels
 ├── playlist_2.json           # Shorter animal playlist (5 levels)
 ├── highscores.json           # Top 5 leaderboard (created after the first game)
+├── requirements.txt          # Python packages (pip install -r requirements.txt)
 └── pose_landmarker_lite.task # MediaPipe pose model (downloaded by test.py)
 ```
 
@@ -148,8 +149,8 @@ Level files are looked up in `annotations/` and `annotations_animals/`, and imag
 
 - Python 3.9 or newer (tested with Python 3.12)
 - A webcam (only needed for playing and for `test.py`)
-- Packages:
+- Packages, listed in `requirements.txt` (opencv-python, mediapipe, numpy):
 
 ```bash
-pip install opencv-python mediapipe numpy
+pip install -r requirements.txt
 ```

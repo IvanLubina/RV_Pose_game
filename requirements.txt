@@ -1,0 +1,4 @@
+# Tested with Python 3.12, opencv-python 4.8.1, mediapipe 0.10.35, numpy 1.26.4
+opencv-python>=4.8
+mediapipe>=0.10.9
+numpy>=1.24

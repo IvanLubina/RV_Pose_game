@@ -1,0 +1,5 @@
+# Local project archive (kept on disk, not in the repo)
+RV_project_Juric_Lubina_Rumbak_Vlasic.zip
+
+# Python cache
+__pycache__/
